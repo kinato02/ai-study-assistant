@@ -1,0 +1,19 @@
+Operating System Unit 1: Process Management
+
+A process is defined as a program in execution. It requires resources such as CPU time, memory, files, and I/O devices to complete its execution. A process moves through several states during its lifetime, including new, ready, running, waiting, and terminated.
+
+There are several types of CPU scheduling algorithms such as First Come First Served (FCFS), Shortest Job First (SJF), Round Robin, and Priority Scheduling.
+
+Round Robin scheduling gives each process a fixed time quantum in a cyclic order. The main advantage of Round Robin is that it is fair and prevents starvation, since every process gets an equal share of CPU time. A major disadvantage of Round Robin is that a very small time quantum increases context switching overhead, which reduces overall system efficiency.
+
+Shortest Job First scheduling selects the process with the smallest execution time next. This algorithm minimizes average waiting time but can lead to starvation of longer processes.
+
+Priority Scheduling assigns CPU to the process with the highest priority value. This can also lead to starvation of low priority processes unless aging is used.
+
+Deadlock is a situation where a set of processes are blocked because each process is holding a resource and waiting for another resource held by another process. For example, process A holds resource 1 and waits for resource 2, while process B holds resource 2 and waits for resource 1, resulting in a permanent block. The four necessary conditions for deadlock are mutual exclusion, hold and wait, no preemption, and circular wait.
+
+Memory management involves allocation and deallocation of memory space to programs as they are needed. Virtual memory is a memory management technique that allows execution of processes that are not completely loaded into memory. It uses a combination of hardware and software to allow a computer to compensate for physical memory shortages.
+
+Thrashing happens when the system spends more time swapping pages in and out of memory than executing processes, causing a severe drop in performance. Thrashing is usually caused by having too many processes running at once with too little available memory.
+
+File systems are responsible for organizing and storing files on secondary storage devices such as hard disks and SSDs. Common file systems include FAT32, NTFS, and ext4. A file system provides functions such as file creation, deletion, reading, writing, and access control.
