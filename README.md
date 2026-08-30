@@ -147,6 +147,9 @@ You have two options — pick whichever feels easier.
 
 ### Option A: Using Git commands (recommended)
 
+This project already comes with git initialized and one commit made, so
+pushing it to GitHub takes just two commands.
+
 **1. Create a new, empty repository on GitHub**
    Go to [github.com/new](https://github.com/new) → name it (e.g.
    `ai-study-assistant`) → **do NOT** tick "Add a README", "Add .gitignore",
@@ -155,12 +158,8 @@ You have two options — pick whichever feels easier.
 
 **2. Open a terminal inside the project folder** (same as Step 3 above)
 
-**3. Run these commands, one at a time:**
+**3. Run these two commands:**
 ```bash
-git init
-git add .
-git commit -m "Initial commit: AI Study Assistant"
-git branch -M main
 git remote add origin https://github.com/YOUR-USERNAME/ai-study-assistant.git
 git push -u origin main
 ```
@@ -169,6 +168,11 @@ showed you in Step 1. If asked to log in, use your GitHub username and a
 [Personal Access Token](https://github.com/settings/tokens) as the
 password (GitHub no longer accepts your regular password over the command
 line).
+
+> If you ever start from a fresh copy that has **no** `.git` folder (e.g.
+> after a plain zip download that stripped it), run `git init`,
+> `git add .`, and `git commit -m "Initial commit"` first, then do steps
+> 1-3 above.
 
 **4. Refresh your GitHub repo page** — all the files should now be there. ✅
 
