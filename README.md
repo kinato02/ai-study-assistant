@@ -70,7 +70,7 @@ Need Python 3.9+? Download it from [python.org/downloads](https://www.python.org
 ### 2. Get the project onto your PC
 Either download/unzip this project, or (once it's on GitHub — see below):
 ```bash
-git clone https://github.com/YOUR-USERNAME/ai-study-assistant.git
+git clone https://github.com/kinato02/ai-study-assistant.git
 cd ai-study-assistant
 ```
 
